@@ -1,6 +1,6 @@
 ## Interface: 120005, 120007
 ## Author: Rhythm
-## Version: 71238
+## Version: 71269
 ## Title: TestServerWorldMap
 ## IconTexture: Interface\AddOns\TestServerWorldMap\Icon.png
 ## X-Curse-Project-ID: 1039290
