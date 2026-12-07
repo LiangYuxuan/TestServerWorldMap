@@ -182,7 +182,11 @@ tileFiles
         return a.index - b.index;
     })
     .reduce((prev, {
-        uiMapID, uiMapArtID, source, fileDataID, cKey,
+        uiMapID,
+        uiMapArtID,
+        source,
+        fileDataID,
+        cKey,
     }) => {
         if (prev.uiMapID !== uiMapID) {
             const uiMapRow = uiMap.getRowData(uiMapID);
