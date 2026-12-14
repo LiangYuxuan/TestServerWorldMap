@@ -186,8 +186,8 @@ importers:
   .:
     dependencies:
       '@rhyster/wow-casc-dbc':
-        specifier: ^2.17.5
-        version: 2.17.5
+        specifier: ^2.17.6
+        version: 2.17.6
       tsx:
         specifier: ^4.23.16
         version: 4.23.16
@@ -445,8 +445,8 @@ packages:
     peerDependencies:
       eslint: '>= 10'
 
-  '@rhyster/wow-casc-dbc@2.17.5':
-    resolution: {integrity: sha512-QehbtFzUXS73VnEkNZZPW//kPiJzuxbjBQ81VtS2iOw39No4T0D47vKHGPDKFAIPmt4FUfOe6Vd7ot7x40Xrwg==}
+  '@rhyster/wow-casc-dbc@2.17.6':
+    resolution: {integrity: sha512-NJ5G1AeK3cUP+G0bNjpHEoZWg+eqx1klurgZPLx+aeUfhio0GEQgpO43P4jA61pD58y5+PrvA1ROArWC+vAJ4g==}
 
   '@stylistic/eslint-plugin@6.1.0':
     resolution: {integrity: sha512-U6X+5shXSFpniAR4Pi4O+ccDxscyky6obXKd+O5P8pGPkGwo4vTdsXynA0ldCi4lwpEPdDLtZbAsci+AnpMvXw==}
@@ -1321,7 +1321,7 @@ snapshots:
       - ts-declaration-location
       - typescript
 
-  '@rhyster/wow-casc-dbc@2.17.5':
+  '@rhyster/wow-casc-dbc@2.17.6':
     dependencies:
       async: 3.2.6
       cli-progress: 3.12.0
